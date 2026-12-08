@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Clima</h1>
+
+        <form id="cliForm">
+            <div>
+                <label for="cli">Digite sua Cidade: </label>
+                <input type="text" id="cliInput" placeholder="Ex: Votuporanga">
+            </div>
+
+            <div>
+                <label for="hora">Momento da medicao</label>
+                <input type="text" id="hora" placeholder="Ex: 12:00">
+            </div>
+
+            <div>
+                <label for="temp">Temperatura</label>
+                <input type="text" id="temp" placeholder="Ex: 23°C">
+            </div>
+
+            <div>
+                <label for="vent">Velocidade do vento</label>
+                <input type="text" id="vent" placeholder="Ex: 10KM/H">
+            </div>
+
+            <div>
+                <label for="dvent">Direção do vento</label>
+                <input type="text" id="dvent" placeholder="Ex: 0° = norte, 90° = leste">
+            </div>
+
+            <div id="resultado"></div>
+            <div id="botoes">
+                <button type="submit" id="btnpesquisar">Buscar</button>
+                <button type="submit" id="btnlimpar">Limpar</button>
+
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
