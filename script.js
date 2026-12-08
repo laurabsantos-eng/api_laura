@@ -8,6 +8,7 @@ btnpesquisarCli.addEventListener("click", event =>{
 
     if (valorCli === ""){
         alert("Por favor, insira uma cidade.");
+        return;
     }
 
     const url = `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(valorCli)}&count=1&language=pt`;
@@ -15,11 +16,10 @@ btnpesquisarCli.addEventListener("click", event =>{
     fetch(url) //dispara uma requisição ao servidor pedindo dados 
     .then(response => response.json()) //converte a resposta em objeto JS
     .then(data => {
-            if(data.results){
+            if(!data.results){
                 alert("A cidade digitada é invalida!");
-                console.error("a cidade digitada esta invalida");
+                throw new Error("a cidade digitada esta invalida");
             }
-            atribuirCampos(data)
 
             const { latitude, longitude } = data.results[0];
             const urlPrevisao = `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current_weather=true&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto&forecast_days=3`;
@@ -32,7 +32,7 @@ btnpesquisarCli.addEventListener("click", event =>{
             atribuirCampos(previsao)
         })
         .catch(erro => {
-            console.error("Erro ao Buscar a previsão");
+            console.error("Erro ao Buscar a previsão", erro);
             alert("Erro ao buscar a previsão")
         })
 });

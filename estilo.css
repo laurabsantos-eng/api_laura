@@ -1,0 +1,30 @@
+/* letra #50C878 */
+/* fundo #00693E */
+/* detalhes #00563B */
+
+body{
+    background-color: #6CB4EE;
+}
+
+form div{
+    margin-bottom: 10px;
+}
+
+label{
+    display: inline-block;
+    width: 100px;
+    color: #16166B;
+}
+
+h1, button{
+    color: #16166B;
+}
+
+input[type="text"]{
+    padding: 5px;
+    width: 200px;
+}
+
+button{
+    background-color: #8AB9F1;
+}
