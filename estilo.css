@@ -16,7 +16,7 @@ label{
     color: #16166B;
 }
 
-h1, button{
+h1{
     color: #16166B;
 }
 
@@ -25,6 +25,18 @@ input[type="text"]{
     width: 200px;
 }
 
-button{
+button, input{
     background-color: #8AB9F1;
+    color: #16166B;
+    border-radius: 10px;
+}
+
+.container{
+    text-align: center;
+    background-color: #8AB9F1;
+    border-radius: 15px;
+    width: 400px;
+    border: 2px solid #fff;
+    margin-left: 35%;
+    margin-top: 100px;
 }
